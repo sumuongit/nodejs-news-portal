@@ -20,8 +20,6 @@ A full-stack news portal built with Node.js, Express.js, React.js and MongoDB. T
 
 ## Project Structure
 
-## Project Structure
-
 ```text
 nodejs-news-portal/
 │
